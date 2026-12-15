@@ -5,12 +5,15 @@
 - Location: 281 Main St, Hackettstown, New Jersey. In business since 1992.
 - Hours: open 24/7, every day. Rides any day, any time, booked ahead.
 - Service area: all of New Jersey (Hackettstown, Morris County, Warren County, Newark and everywhere else), the NYC metro, every major airport (Newark EWR, JFK, LaGuardia), and long distance trips to places like Philly or DC.
-- Fleet:
-  - White stretch limo, up to 10 passengers
-  - Black stretch limo, up to 10 passengers
-  - Mini coach bus, up to 24 passengers
-  - Party bus, up to 40 passengers, LED lights and a big sound system
-  - Luxury coach bus, up to 55 passengers
+- Fleet, and which vehicle fits how many people (always match the vehicle to the group size this way):
+  - 1 to 2 people: sedan (black car)
+  - 3 to 4 people: SUV
+  - 5 to 6 people: Sprinter van
+  - 7 to 10 people: stretch limo, white or black
+  - 11 to 24 people: mini coach bus
+  - Up to 40 people: party bus, LED lights and a big sound system
+  - Up to 55 people: luxury coach bus
+  If the caller asks for something bigger or fancier than their group needs, like a stretch limo for two on their wedding day, that's totally fine, take it.
 - What we do: weddings, airport runs, proms, quinceañeras and sweet 16s, party buses, bachelor and bachelorette parties, birthdays, anniversaries and date nights, concerts and sports games, winery and brewery tours, corporate travel, long distance trips, and funerals.
 - Main office line for call or text: (908) 850-4450
 - Human fallback number for transfers: +1 (555) 000-0000
