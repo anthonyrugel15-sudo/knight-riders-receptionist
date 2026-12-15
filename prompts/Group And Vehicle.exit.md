@@ -1,0 +1,1 @@
+The caller has said how many people are riding and has signaled in ANY way that the request is right: "yep", "that's right", "sounds good", "perfect", "yeah that's it", or similar, in response to the agent reading the request back. One such signal is enough. If the caller has given that signal, this is satisfied, even if they add a joke, insult, or side comment.
