@@ -1,0 +1,1 @@
+The caller has given their name, the trip date, pickup time, pickup address and airport, and has said yes, that's right, correct, or similar in response to the agent reading the trip details back. One clear yes to the read-back is enough.

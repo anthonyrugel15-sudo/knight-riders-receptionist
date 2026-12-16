@@ -51,7 +51,7 @@ def build_snapshot(g, cfg, key):
 
     scenario["data"]["name"] = scenario["data"]["rule"] = "Receptionist"
     scenario["data"]["entry"].update(label="Receptionist", description=(
-        "Every caller belongs here for the whole call: booking, the car, questions, banter, complaints, "
+        "Every caller belongs here for the whole call: rides, reservations, transfers, questions, complaints, "
         "asking if this is an AI. Only leave once the caller has said they have nothing else."))
     hub = {"id": "agent", "type": "agent", "position": {"x": 400, "y": 160}, "data": {
         "prompt": "Never run the conversation yourself. Keep every caller in the Receptionist flow, "

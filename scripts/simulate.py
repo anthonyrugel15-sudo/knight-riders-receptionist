@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Text-only test call against your receptionist. No phone needed, nothing is dialed.
 
-    python3 scripts/simulate.py                          # runs tests/happy_path.json
-    python3 scripts/simulate.py tests/rude_caller.json
+    python3 scripts/simulate.py                          # runs tests/airport_round_trip.json
+    python3 scripts/simulate.py tests/wedding.json
 
 Heads up: the flow sends its real text message during the test. It goes to
 phone_number in config.json (your own Bland number), not to a customer.
@@ -20,7 +20,7 @@ def main():
     state = load_state()
     if not (state.get("pathway_id") or state.get("agent_id")):
         sys.exit("Run python3 scripts/setup.py first.")
-    turns_file = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "tests/happy_path.json")
+    turns_file = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "tests/airport_round_trip.json")
     turns = json.loads(turns_file.read_text())
     number = cfg.get("phone_number", "+15555550100")
     finished = test_agent(state["agent_id"], key, number, turns) if state.get("agent_id") else \

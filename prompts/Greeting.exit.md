@@ -1,1 +1,1 @@
-You must find out what the caller is calling about, specifically whether they want to book a ride, get a quote, or are calling about something else.
+The caller has said why they are calling: an airport ride, a wedding, another event or ride, an existing reservation, asking for Norman or Anthony by name, or a complaint, lost item, billing question, message or other request.

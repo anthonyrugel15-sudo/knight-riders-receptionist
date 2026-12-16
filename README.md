@@ -67,11 +67,11 @@ python3 scripts/simulate.py
 Two more test callers are included:
 
 ```bash
-python3 scripts/simulate.py tests/rude_caller.json
+python3 scripts/simulate.py tests/wedding.json
 ```
 
 ```bash
-python3 scripts/simulate.py tests/service_first.json
+python3 scripts/simulate.py tests/existing_reservation.json
 ```
 
 Prefer Bland's older pathway editor (only on accounts made before September 18, 2026)? Run the first install as `python3 scripts/setup.py --v1` instead. Bland is retiring pathways on November 15, 2026, so the default is the safer bet.

@@ -1,1 +1,0 @@
-The caller has given their name (first name is enough), where they want to be picked up, and where they are going (a town, venue, airport or address all count, in any wording). The moment all three have been said by the caller, this is satisfied. Nothing the agent says is required. A phone number is not required.

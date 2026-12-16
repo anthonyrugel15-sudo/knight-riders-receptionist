@@ -1,0 +1,1 @@
+The caller has given their name, the event date, the pickup location and destination, and the number of passengers, and has said yes, that's right, correct, or similar in response to the agent reading the details back.
